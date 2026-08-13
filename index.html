@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitLab End-to-End Tutorial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <header class="site-header">
+    <div class="brand-wrap">
+      <img src="assets/icons/gitlab-mark.svg" alt="GitLab icon" class="brand-icon" />
+      <span class="brand-name">GitLab Journey</span>
+    </div>
+
+    <button id="menuButton" class="menu-button" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+
+    <nav id="topNav" class="top-nav">
+      <a href="#start">Start</a>
+      <a href="#steps">Steps</a>
+      <a href="#lab">Command Lab</a>
+      <a href="#checklist">Checklist</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="start" class="hero reveal">
+      <div class="hero-text">
+        <p class="eyebrow">Colorful End-to-End Tutorial</p>
+        <h1>Master GitLab from first account to production deployment</h1>
+        <p>
+          Learn the full workflow: plan, code, branch, merge, test, secure, and deploy.
+          This guide is hands-on and made for beginners and intermediate developers.
+        </p>
+        <div class="hero-actions">
+          <a href="#steps" class="btn btn-primary">Begin Tutorial</a>
+          <a href="#lab" class="btn btn-outline">Practice Commands</a>
+        </div>
+      </div>
+      <div class="hero-image-card">
+        <img src="assets/images/hero-gitlab.svg" alt="Illustration of GitLab workflow" />
+      </div>
+    </section>
+
+    <section class="progress-panel reveal">
+      <div>
+        <h2>Your Learning Progress</h2>
+        <p>Complete checklist items to fill the progress meter.</p>
+      </div>
+      <div class="progress-bar-wrap" aria-label="Tutorial progress">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+      <p id="progressText" class="progress-text">0% complete</p>
+    </section>
+
+    <section id="steps" class="steps reveal">
+      <div class="section-heading">
+        <h2>End-to-End GitLab Roadmap</h2>
+        <p>Follow these phases in order for a full modern DevOps workflow.</p>
+      </div>
+
+      <div class="step-grid">
+        <article class="step-card">
+          <img src="assets/icons/account.svg" alt="Account setup icon" class="step-icon" />
+          <h3>1. Create Account and Project</h3>
+          <p>Create your GitLab account, choose group or personal namespace, and initialize a new project repository.</p>
+        </article>
+
+        <article class="step-card">
+          <img src="assets/icons/repository.svg" alt="Repository setup icon" class="step-icon" />
+          <h3>2. Connect Local Repository</h3>
+          <p>Clone an existing GitLab project or push a local project to GitLab using a remote URL and personal access token.</p>
+        </article>
+
+        <article class="step-card">
+          <img src="assets/icons/branch.svg" alt="Branch workflow icon" class="step-icon" />
+          <h3>3. Branch Strategy</h3>
+          <p>Create feature branches from main, keep commits focused, and pull often to stay up to date.</p>
+        </article>
+
+        <article class="step-card">
+          <img src="assets/icons/merge.svg" alt="Merge request icon" class="step-icon" />
+          <h3>4. Merge Requests and Review</h3>
+          <p>Open a merge request with clear description, assign reviewers, and resolve comments before merging.</p>
+        </article>
+
+        <article class="step-card">
+          <img src="assets/icons/pipeline.svg" alt="Pipeline icon" class="step-icon" />
+          <h3>5. CI Pipeline with .gitlab-ci.yml</h3>
+          <p>Define stages such as lint, test, and build. Use shared runners or custom runners for automated quality checks.</p>
+        </article>
+
+        <article class="step-card">
+          <img src="assets/icons/deploy.svg" alt="Deploy icon" class="step-icon" />
+          <h3>6. Deploy and Monitor</h3>
+          <p>Deploy to staging first, then production. Track logs and metrics to verify healthy releases.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="lab" class="command-lab reveal">
+      <div class="section-heading">
+        <h2>Command Lab</h2>
+        <p>Search and copy common commands for each workflow stage.</p>
+      </div>
+
+      <input id="commandSearch" class="search-input" type="search" placeholder="Search command topics, for example: branch, pipeline, merge" />
+
+      <div id="commandList" class="command-list">
+        <article class="command-card" data-tags="git setup clone remote">
+          <h3>Clone a GitLab repository</h3>
+          <pre><code>git clone https://gitlab.com/your-group/your-project.git</code></pre>
+          <button class="copy-btn" data-copy="git clone https://gitlab.com/your-group/your-project.git">Copy</button>
+        </article>
+
+        <article class="command-card" data-tags="branch feature checkout">
+          <h3>Create and switch to a feature branch</h3>
+          <pre><code>git checkout -b feature/user-auth</code></pre>
+          <button class="copy-btn" data-copy="git checkout -b feature/user-auth">Copy</button>
+        </article>
+
+        <article class="command-card" data-tags="commit push origin">
+          <h3>Commit and push changes</h3>
+          <pre><code>git add .
+git commit -m "Add login form"
+git push origin feature/user-auth</code></pre>
+          <button class="copy-btn" data-copy="git add .\ngit commit -m \"Add login form\"\ngit push origin feature/user-auth">Copy</button>
+        </article>
+
+        <article class="command-card" data-tags="pipeline ci yaml lint test">
+          <h3>Sample .gitlab-ci.yml</h3>
+          <pre><code>stages:
+  - lint
+  - test
+
+lint_job:
+  stage: lint
+  script:
+    - npm ci
+    - npm run lint
+
+test_job:
+  stage: test
+  script:
+    - npm test</code></pre>
+          <button class="copy-btn" data-copy="stages:\n  - lint\n  - test\n\nlint_job:\n  stage: lint\n  script:\n    - npm ci\n    - npm run lint\n\ntest_job:\n  stage: test\n  script:\n    - npm test">Copy</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="checklist" class="checklist reveal">
+      <div class="section-heading">
+        <h2>Hands-on Completion Checklist</h2>
+        <p>Mark each action as you complete it in your real GitLab project.</p>
+      </div>
+
+      <div id="todoList" class="todo-list">
+        <label><input type="checkbox" class="todo-item" /> Created a GitLab account and a new project</label>
+        <label><input type="checkbox" class="todo-item" /> Cloned the repo locally</label>
+        <label><input type="checkbox" class="todo-item" /> Created and pushed a feature branch</label>
+        <label><input type="checkbox" class="todo-item" /> Opened and completed a merge request</label>
+        <label><input type="checkbox" class="todo-item" /> Added a working .gitlab-ci.yml pipeline</label>
+        <label><input type="checkbox" class="todo-item" /> Deployed to staging or production</label>
+      </div>
+    </section>
+
+    <section class="visual-flow reveal">
+      <div class="section-heading">
+        <h2>Pipeline Visual Map</h2>
+        <p>A simple visual of code to deployment in GitLab CI/CD.</p>
+      </div>
+      <div class="flow-image-card">
+        <img src="assets/images/pipeline-map.svg" alt="GitLab pipeline map from commit to deploy" />
+      </div>
+    </section>
+
+    <section id="quiz" class="quiz reveal">
+      <div class="section-heading">
+        <h2>Quick Knowledge Check</h2>
+        <p>Try this mini quiz to verify your understanding.</p>
+      </div>
+
+      <form id="quizForm" class="quiz-form">
+        <fieldset>
+          <legend>Which file defines GitLab CI jobs?</legend>
+          <label><input type="radio" name="q1" value="a" /> package.json</label>
+          <label><input type="radio" name="q1" value="b" /> .gitlab-ci.yml</label>
+          <label><input type="radio" name="q1" value="c" /> README.md</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>What is the recommended way to contribute code?</legend>
+          <label><input type="radio" name="q2" value="a" /> Commit directly to main</label>
+          <label><input type="radio" name="q2" value="b" /> Create feature branch and open MR</label>
+          <label><input type="radio" name="q2" value="c" /> Edit files only in GitLab web UI</label>
+        </fieldset>
+
+        <button type="submit" class="btn btn-primary">Check Answers</button>
+      </form>
+
+      <p id="quizResult" class="quiz-result" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built for learning GitLab workflow from zero to deployment.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/tutorial.js"></script>
+</body>
+</html>

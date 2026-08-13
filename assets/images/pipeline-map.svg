@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 280" role="img" aria-label="GitLab pipeline flow">
+  <rect width="860" height="280" rx="20" fill="#f8fafc"/>
+
+  <rect x="30" y="90" width="140" height="90" rx="12" fill="#ffedd5"/>
+  <text x="55" y="140" font-family="Arial, sans-serif" font-size="20" fill="#9a3412">Commit</text>
+
+  <rect x="210" y="90" width="140" height="90" rx="12" fill="#fef3c7"/>
+  <text x="240" y="140" font-family="Arial, sans-serif" font-size="20" fill="#92400e">Lint</text>
+
+  <rect x="390" y="90" width="140" height="90" rx="12" fill="#dbeafe"/>
+  <text x="425" y="140" font-family="Arial, sans-serif" font-size="20" fill="#1d4ed8">Test</text>
+
+  <rect x="570" y="90" width="140" height="90" rx="12" fill="#dcfce7"/>
+  <text x="590" y="140" font-family="Arial, sans-serif" font-size="20" fill="#166534">Build</text>
+
+  <rect x="730" y="90" width="100" height="90" rx="12" fill="#fee2e2"/>
+  <text x="745" y="140" font-family="Arial, sans-serif" font-size="20" fill="#b91c1c">Deploy</text>
+
+  <path d="M170 135h32M350 135h32M530 135h32M710 135h20" stroke="#334155" stroke-width="4"/>
+  <polygon points="202,135 192,129 192,141" fill="#334155"/>
+  <polygon points="382,135 372,129 372,141" fill="#334155"/>
+  <polygon points="562,135 552,129 552,141" fill="#334155"/>
+  <polygon points="732,135 722,129 722,141" fill="#334155"/>
+</svg>

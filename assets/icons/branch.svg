@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Branch icon">
+  <rect width="48" height="48" rx="12" fill="#fef3c7"/>
+  <circle cx="14" cy="14" r="4" fill="#d97706"/>
+  <circle cx="34" cy="14" r="4" fill="#d97706"/>
+  <circle cx="24" cy="34" r="4" fill="#d97706"/>
+  <path d="M14 14v8c0 7 4 12 10 12" stroke="#d97706" stroke-width="3" fill="none"/>
+  <path d="M34 14v8c0 7-4 12-10 12" stroke="#d97706" stroke-width="3" fill="none"/>
+</svg>

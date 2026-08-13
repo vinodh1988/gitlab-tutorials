@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-label="GitLab tutorial hero illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1c2"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" rx="24" fill="url(#bg)"/>
+  <rect x="70" y="70" width="580" height="340" rx="18" fill="#ffffff" opacity="0.88"/>
+
+  <rect x="110" y="118" width="210" height="130" rx="12" fill="#ffedd5"/>
+  <text x="130" y="155" font-family="Arial, sans-serif" font-size="18" fill="#9a3412">Plan</text>
+  <text x="130" y="182" font-family="Arial, sans-serif" font-size="14" fill="#9a3412">Issues and boards</text>
+
+  <rect x="360" y="118" width="210" height="130" rx="12" fill="#dbeafe"/>
+  <text x="380" y="155" font-family="Arial, sans-serif" font-size="18" fill="#1d4ed8">Code</text>
+  <text x="380" y="182" font-family="Arial, sans-serif" font-size="14" fill="#1d4ed8">Branches and MRs</text>
+
+  <rect x="235" y="270" width="250" height="90" rx="12" fill="#dcfce7"/>
+  <text x="265" y="310" font-family="Arial, sans-serif" font-size="18" fill="#166534">CI/CD</text>
+  <text x="265" y="334" font-family="Arial, sans-serif" font-size="14" fill="#166534">Test, package, deploy</text>
+
+  <path d="M320 183h30" stroke="#9a3412" stroke-width="4"/>
+  <path d="M570 183h38v132h-124" stroke="#1d4ed8" stroke-width="4" fill="none"/>
+</svg>

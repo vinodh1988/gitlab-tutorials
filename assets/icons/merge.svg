@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Merge icon">
+  <rect width="48" height="48" rx="12" fill="#fee2e2"/>
+  <circle cx="14" cy="14" r="4" fill="#ef4444"/>
+  <circle cx="14" cy="34" r="4" fill="#ef4444"/>
+  <circle cx="34" cy="24" r="4" fill="#ef4444"/>
+  <path d="M18 14h6c6 0 10 4 10 10" stroke="#ef4444" stroke-width="3" fill="none"/>
+  <path d="M18 34h6c6 0 10-4 10-10" stroke="#ef4444" stroke-width="3" fill="none"/>
+</svg>
